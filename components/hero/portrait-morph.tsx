@@ -314,7 +314,7 @@ export function PortraitMorph({
       ref={containerRef}
       role="img"
       aria-label={alt}
-      className={`${className ?? ""} relative h-full w-full grayscale`}
+      className={`${className ?? ""} relative h-full w-full`}
     >
       {!ready ? (
         <img
