@@ -481,4 +481,4 @@ const Aurora = ({
   );
 };
 
-export default Aurora;
+export default aurora;
