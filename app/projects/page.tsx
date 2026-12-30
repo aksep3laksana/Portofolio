@@ -21,7 +21,7 @@ export default function ProjectsPage(): ReactNode {
           </h1>
           <p className="text-foreground/65 max-w-[33ch] text-[20px] leading-[1.4] tracking-tight sm:text-[22px]">
             Portofolio lengkap ada di{" "}
-            <a className="underline" href="https://l1nk.dev/portoaksep" target="_blank" rel="noopener noreferrer">l1nk.dev/portoaksep</a>.
+            <a className="underline" href="https://l1nk.dev/portoaksep" target="_blank" rel="noopener noreferrer">https://drive.google.com/file/d/1zLVgbEMP0BGHbmrQBZU8-5v26FGB5lkl/view?usp=sharing</a>.
           </p>
         </FadeIn>
       </section>
