@@ -22,7 +22,7 @@ export function Hero(): ReactNode {
             </p>
 
             <h1 className="text-foreground text-[2.5rem] leading-[1.05] font-medium tracking-tight lg:text-[3.65rem]">
-              <span className="block whitespace-nowrap">AKSEP TRI LAKSANA A.R</span>
+              <span className="block whitespace-nowrap">AKSEP TRI LAKSANA</span>
               <span className="block whitespace-nowrap">Designer Graphic</span>
             </h1>
 
