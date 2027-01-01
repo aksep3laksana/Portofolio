@@ -18,12 +18,12 @@ export function Hero(): ReactNode {
               <span aria-hidden="true" className="mx-0.5">
                 👋
               </span>
-              , aku Aksep
+              , aku
             </p>
 
             <h1 className="text-foreground text-[2.5rem] leading-[1.05] font-medium tracking-tight lg:text-[3.65rem]">
-              <span className="block whitespace-nowrap">Graphic designer</span>
-              <span className="block whitespace-nowrap">dari Tegal</span>
+              <span className="block whitespace-nowrap">AKSEP TRI LAKSANA A.R</span>
+              <span className="block whitespace-nowrap">Designer Graphic</span>
             </h1>
 
             <p className="text-foreground/65 max-w-[34ch] text-[22px] leading-[1.4] tracking-tight">
