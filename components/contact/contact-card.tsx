@@ -39,7 +39,7 @@ export function ContactCard(): ReactNode {
                     lucideIcon={Mail}
                   />
                   <SocialIcon href="https://wa.me/62881022863373" label="WhatsApp" lucideIcon={MessageCircle} />
-                  <SocialIcon href="https://instagram.com/aksep3laksana_" label="Instagram" lucideIcon={Camera} />
+                  <SocialIcon href="https://instagram.com/_______triii___" label="Instagram" lucideIcon={Camera} />
                 </div>
                 <div className="flex flex-col items-center gap-1 text-center">
                   <p className="text-foreground/70 text-[13px] tracking-tight">
