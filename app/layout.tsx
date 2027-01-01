@@ -7,6 +7,7 @@ import type { Metadata, Viewport } from "next";
 import { Fraunces, Geist, Geist_Mono } from "next/font/google";
 import type { ReactNode } from "react";
 import "./globals.css";
+import { WelcomeScreen } from "@/components/layout/welcome-screen";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -51,6 +52,7 @@ export default function RootLayout({
       className={`${geistSans.variable} ${geistMono.variable} ${fraunces.variable}`}
     >
       <body className="bg-background text-foreground min-h-screen font-sans antialiased">
+        <WelcomeScreen />
         <Providers>
           <div
             className="pointer-events-none absolute inset-x-0 top-0 z-[9999] block h-2.5 bg-[var(--frame)] max-[850px]:hidden"
