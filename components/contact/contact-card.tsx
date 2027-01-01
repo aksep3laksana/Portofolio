@@ -43,10 +43,10 @@ export function ContactCard(): ReactNode {
                 </div>
                 <div className="flex flex-col items-center gap-1 text-center">
                   <p className="text-foreground/70 text-[13px] tracking-tight">
-                    2026 &copy; Aksep Tri Laksana A.R.
+                    2027 &copy; Aksep Tri Laksana A.R.
                   </p>
                   <p className="text-foreground/45 text-[12px] tracking-tight">
-                    Template: React Bits Pro
+                    Terima Kasih
                   </p>
                 </div>
               </div>
