@@ -3,6 +3,7 @@ import type { ComponentType, ReactNode } from "react";
 import Image from "next/image";
 import Link from "next/link";
 
+import { KaryaSlider } from "./karya-slider";
 import { FadeIn } from "@/components/ui/motion-primitives";
 
 type Project = {
@@ -60,11 +61,15 @@ export function Projects({
           </FadeIn>
         ) : null}
 
-        <div className="columns-1 gap-6 md:columns-2 md:gap-7">
-          {items.map((project, index) => (
-            <ProjectCard key={project.id} project={project} index={index} />
-          ))}
-        </div>
+        {viewMoreVisible ? (
+          <KaryaSlider works={PROJECTS} />
+        ) : (
+          <div className="columns-1 gap-6 md:columns-2 md:gap-7">
+            {items.map((project, index) => (
+              <ProjectCard key={project.id} project={project} index={index} />
+            ))}
+          </div>
+        )}
 
         {viewMoreVisible ? (
           <div className="mt-12 flex justify-center sm:mt-16">
