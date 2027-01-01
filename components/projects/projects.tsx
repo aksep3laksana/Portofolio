@@ -1,4 +1,4 @@
-import { ArrowRight, Coffee, Megaphone, Store, Wheat } from "lucide-react";
+import { ArrowRight, Calendar, Coffee, Megaphone, Store, Wheat } from "lucide-react";
 import type { ComponentType, ReactNode } from "react";
 import Image from "next/image";
 import Link from "next/link";
@@ -18,6 +18,17 @@ type Project = {
 };
 
 const PROJECTS: Project[] = [
+    {
+    id: "kalender",
+    icon: Calendar,
+    iconLabel: "Kalender 2027",
+    title: "Desain kalender 2027",
+    description: "Kalender siap cetak dengan tata letak tanggal yang rapi dan mudah dibaca.",
+    meta: "Desain cetak",
+    imageClass: "aspect-[297/420]",
+    image: "/karya-kalender.jpg",
+    imageAlt: "Desain kalender 2027",
+  },
   { id: "karce", icon: Coffee, iconLabel: "Karce Coffee", title: "Identitas merek untuk kedai kopi", description: "Logo, variasi warna, tipografi, serta penerapan pada gelas dan papan nama.", meta: "Branding", imageClass: "aspect-[1272/1600]", image: "/karya-karce.webp", imageAlt: "Identitas merek untuk kedai kopi" },
   { id: "persekat", icon: Megaphone, iconLabel: "Persekat", title: "Konten media sosial Persekat Tegal", description: "Desain matchday, gol, klasemen, starting XI, dan jadwal pertandingan.", meta: "Social Media Specialist", imageClass: "aspect-[1600/988]", image: "/karya-persekat.webp", imageAlt: "Konten media sosial Persekat Tegal" },
   { id: "hasta", icon: Store, iconLabel: "8 Hasta Street Food Station", title: "Gate event sesuai permintaan pelanggan", description: "Gerbang masuk bernuansa tropis untuk pasar kreasi Geger Geden, lengkap dengan logo tenant.", meta: "Desain gate event", imageClass: "aspect-[1600/785]", image: "/karya-hasta.webp", imageAlt: "Gate event sesuai permintaan pelanggan" },
