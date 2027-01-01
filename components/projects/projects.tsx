@@ -62,7 +62,7 @@ export function Projects({
         ) : null}
 
         {viewMoreVisible ? (
-          <KaryaSlider works={PROJECTS} />
+          <KaryaSlider works={PROJECTS.map(({ id, iconLabel, image, imageAlt }) => ({ id, iconLabel, image, imageAlt }))} />
         ) : (
           <div className="columns-1 gap-6 md:columns-2 md:gap-7">
             {items.map((project, index) => (
