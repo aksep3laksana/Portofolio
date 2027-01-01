@@ -26,7 +26,7 @@ const PROJECTS: Project[] = [
     description: "Kalender siap cetak dengan tata letak tanggal yang rapi dan mudah dibaca.",
     meta: "Desain cetak",
     imageClass: "aspect-[297/420]",
-    image: "/karya-kalender.jpg",
+    image: "/karya-kalender.webp",
     imageAlt: "Desain kalender 2027",
   },
   { id: "karce", icon: Coffee, iconLabel: "Karce Coffee", title: "Identitas merek untuk kedai kopi", description: "Logo, variasi warna, tipografi, serta penerapan pada gelas dan papan nama.", meta: "Branding", imageClass: "aspect-[1272/1600]", image: "/karya-karce.webp", imageAlt: "Identitas merek untuk kedai kopi" },
